@@ -11,6 +11,7 @@ python(2.6または2.7)とwxpython（2.8または2.9）が動けば大抵のOS�
 Windows(7/8/8.1）とMac（El Capitanまで）の動作確認が取れています。  
 
 ## 使い方
+### まずはpython環境の準備
 ・python2.6または2.7をインストールします。  
 ・wxpython2.9あたりをインストールします。  
 ・pythonを実行後、import wxとうって、問題なければ使えます。  
@@ -24,3 +25,10 @@ Type "help", "copyright", "credits" or "license" for more information.
 '2.9.5.0'
 >>> ^D(python終了）
 ```
+### プログラムファイルの準備。
+海戦・ドロップ報告書.csvファイルがあるフォルダに、kancollehist.pyとkancolle_deffs.pyをコピー。  
+以下のコマンドで実行開始。  
+```
+$ python kancollehist.py
+```
+
