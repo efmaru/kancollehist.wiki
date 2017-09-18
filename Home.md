@@ -4,3 +4,21 @@
 おもに、海域または日付での編成検索、ドロップの検索が行えます。
 ![メインウィンドウ](http://www.asteria-net.jp/~kancollehist/kancollehist_main.png)
 そのうちなんちゃって戦果計算も実装予定。
+
+## プラットフォーム
+python(2.6または2.7)とwxpython（２．８または2.9）が動けば大抵のOSで動作するはず。  
+今のところ、開発環境がGoogle ドライブ上にログとかプログラムを置いて行っているので、  
+Windows(7/8/8.1）とMac（El Capitanまで）の動作確認が取れています。  
+
+## 使い方
+・python2.6または2.7をインストールします。
+・wxpython2.9あたりをインストールします。
+・pythonを実行後、import wxとうって、問題なければ使えます。
+```
+$ python
+Python 2.7.10 (default, Oct 23 2015, 19:19:21) 
+[GCC 4.2.1 Compatible Apple LLVM 7.0.0 (clang-700.0.59.5)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import wx
+>>> ^D(python終了）
+```
