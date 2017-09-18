@@ -11,9 +11,9 @@ python(2.6または2.7)とwxpython（２．８または2.9）が動けば大抵�
 Windows(7/8/8.1）とMac（El Capitanまで）の動作確認が取れています。  
 
 ## 使い方
-・python2.6または2.7をインストールします。
-・wxpython2.9あたりをインストールします。
-・pythonを実行後、import wxとうって、問題なければ使えます。
+・python2.6または2.7をインストールします。  
+・wxpython2.9あたりをインストールします。  
+・pythonを実行後、import wxとうって、問題なければ使えます。  
 ```
 $ python
 Python 2.7.10 (default, Oct 23 2015, 19:19:21) 
