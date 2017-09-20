@@ -11,6 +11,10 @@
 python(2.6または2.7)とwxpython（2.8または2.9）が動けば大抵のOSで動作するはず。  
 今のところ、開発環境がGoogle ドライブ上にログとかプログラムを置いて行っているので、  
 Windows(7/8/8.1）とMac（El Capitanまで）の動作確認が取れています。  
+※Windows10では、python/wxPythonともにインストールできるのですが、  
+　import wxが出来ない（一旦解決したこともある）  
+　impoer wx.calendarが出来ない（原因不明。wx.lib.calendarならできるが、いろいろ問題が）  
+ということで、調査中です。  
 
 ## 使い方
 ### まずはpython環境の準備
